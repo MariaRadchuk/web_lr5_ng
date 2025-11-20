@@ -1,0 +1,48 @@
+.home {
+  text-align: center;
+  padding: 80px 20px;
+  min-height: 100vh;
+  background: #f5f7fa;
+}
+
+h1 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+  font-size: 2.5rem;
+}
+
+h1 small {
+  font-size: 1.5rem;
+  color: #7f8c8d;
+}
+
+p {
+  font-size: 1.4rem;
+  color: #34495e;
+  margin-bottom: 60px;
+}
+
+.buttons {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.btn {
+  padding: 30px;
+  font-size: 1.5rem;
+  border: none;
+  border-radius: 16px;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.primary {
+  background: #3498db;
+}
+.success {
+  background: #27ae60;
+}

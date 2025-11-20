@@ -1,0 +1,15 @@
+<div class="container">
+  <h2>Матриця 3 × 15</h2>
+  <button class="gen-btn" (click)="generateNewMatrix()">Згенерувати нову матрицю</button>
+
+  <div class="matrix">
+    <div *ngFor="let row of matrix" class="row">
+      <span *ngFor="let cell of row" class="cell">{{ cell }}</span>
+    </div>
+  </div>
+
+  <div class="result" *ngIf="duplicate">
+    <p><strong>Значення:</strong> {{ duplicate.value }}</p>
+    <p><strong>Індекси:</strong> {{ duplicate.indices.join(' та ') }}</p>
+  </div>
+</div>
